@@ -41,9 +41,7 @@ jobs:
       
   test:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: '3.x'
+    
     steps:
     - name: Run unit tests
       run: |
